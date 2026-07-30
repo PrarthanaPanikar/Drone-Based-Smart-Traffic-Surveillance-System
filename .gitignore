@@ -1,0 +1,39 @@
+# Environment secrets
+.env
+*.env
+backend/.env
+frontend/.env
+
+# Keep environment examples
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Python environments
+venv/
+.venv/
+
+# Node
+node_modules/
+**/node_modules/
+
+# Uploaded videos
+backend/uploads/
+backend/uploads/*
+
+# YOLO weights
+*.pt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
